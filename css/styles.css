@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg-primary: #f8fafc;
+  --text-main: #1e293b;
+  --accent-color: #0284c7;
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+}
+
+[v-cloak] {
+  display: none !important;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.6;
+  padding: 0;
+  margin: 0;
+}
+
+section {
+  padding: 4rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.accent-text {
+  color: var(--accent-color);
+}
+
+.form-control:focus {
+  border-color: var(--accent-color);
+  box-shadow: none;
+}
+
+.table th {
+  font-weight: 600;
+  color: #475569;
+}
